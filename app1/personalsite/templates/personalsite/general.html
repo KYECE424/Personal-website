@@ -1,0 +1,122 @@
+{% load static %}
+<!DOCTYPE HTML>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>General</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #58858d;
+        }
+        h1 {
+            color: #131212;
+        }
+        p {
+            color: #2e2c2c;
+            line-height: 1.6;
+        }
+        .portal-container {
+            max-width: 1200px;
+            margin: 0 auto 20px auto;
+            display: flex;
+            justify-content: center;   /* centers the row */
+            align-items: center;
+            gap: 15px;
+            padding: 0;
+            list-style: none;
+        }
+
+.portal-card {
+            background: white;
+            width: 140px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            text-align: center;        /* centers text inside card */
+            list-style: none;
+        }
+
+        .portal-card a {
+            display: block;            /* makes link fill the card area better */
+            text-align: center;        /* centers button text */
+            text-decoration: none;
+            color: #131212;
+            font-weight: bold;
+        }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f2f2f2;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+      <div id="background"></div>
+      <div id="top"></div>
+      <div id="header"></div>
+      <div class="portal-container" id="portals">
+      <ul class="portal-container">
+        <li class="portal-card">
+            <p style="text-align: center;"><a href="">Home</a></p>
+        </li>
+        <li class="portal-card">
+                <p style="text-align: center;"><a href="">About me</a></p>
+        </li>
+        <li class="portal-card">
+            <p style="text-align: center;"><a href="">Experiences</a></p>
+        </li>
+        <li class="portal-card">
+            <p style="text-align: center;"><a href="">Projects</a></p>
+        </li>
+        <li class="portal-card">
+            <p style="text-align: center;"><a href="">Documents</a></p>
+        </li>
+    </ul>
+      </div>
+      <div class="content" id="content">
+        <div class = "container">
+            <img src="{% static 'images/profile_picture.jpg' %}" alt="Profile Picture" style="display: block; margin-left: auto; margin-right: auto; width: 200px; height: 200px; border-radius: 50%;">
+        </div>
+        <div class="container">
+            <h1 style="text-align: center;">General</h1>
+            <hr>
+            <h3 style="text-align: center;">Introduction</h3>
+            <p style="text-align: center;">
+               Welcome to my personal website! I am Kuanyu Chen, a Computer Science <br>
+               student with a passion for software development, backend systems, and <br>
+               building useful technology. Here you will find my projects, experiences, <br>
+               and the work I have done as I grow my skills and explore new opportunities <br>
+               in tech.
+            </p>
+            <hr>
+        </div>
+        <div>
+            <h3 style="text-align: center;">Contact Information</h3>
+            <p style="text-align: center;"><b>Phone numbers:</b></p>
+            <p style="text-align: center;">(US) +1 (765) 715-0728 </p>
+            <p style="text-align: center;">(TW) +886 (907) 488-459 </p>
+            <hr>
+            <p style="text-align: center;"><b>Email:</b></p>
+            <p style="text-align: center;">ericchenguanyui@gmail.com</p>
+            <hr>
+        </div>
+        <div>
+            <address>
+                <h3 style="text-align: center;">Address:</h3>
+                <p style="text-align: center;">(US) 101 Main Street, Apt425, Lafayette, In 47901</p>
+                <p style="text-align: center;">(TW) 135 Beixin Rd, 13F, Xindian Dist. New Taipei City 231</p>
+                <hr>
+        </div>
+      </div>
+      <div id="bottom"></div>  
+
+
+
+
+</body>
+</html>
